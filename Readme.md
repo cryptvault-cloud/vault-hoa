@@ -6,7 +6,7 @@ Check out [CryptVault](https://cryptvault.cloud).
 
 ```
 NAME:
-   vault-hoa - vault-client
+   vault-hoa - vault-hoa
 
 USAGE:
    vault-hoa [global options] command [command options] {application commend to executed }
@@ -25,11 +25,12 @@ GLOBAL OPTIONS:
    --help, -h                            show help
 ```
 
-# Configuration 
+# Configuration
 
 It is possible to map the keys of the environment variables to new names via configuration.
 
 vault.env
+
 ```
 VAULT_VALUE_KEY_A=NEW_KEY_NAME
 VAULT_VALUE_KEY_B=OTHER_NEW_KEY_NAME
@@ -44,11 +45,13 @@ to find out current environment keys execute `vault-hoa keys`
 ```
 go install github.com/cryptvault-cloud/vault-hoa@latest
 ```
+
 # With Docker
+
 ```sh
 docker pull ghcr.io/cryptvault-cloud/vault-hoa:latest
 
-docker run -e VAULT_ID=[your-vault-id] -e VAULT_IDENTITY_KEY=[identity private key]  ghcr.io/cryptvault-cloud/vault-hoa:latest env  
+docker run -e VAULT_ID=[your-vault-id] -e VAULT_IDENTITY_KEY=[identity private key]  ghcr.io/cryptvault-cloud/vault-hoa:latest env
 ```
 
 ## Use multistage build (simple example)
@@ -68,7 +71,7 @@ CMD ["./vault-hoa", "./app"]
 
 ```
 
-or by downloading the binary 
+or by downloading the binary
 
 (For example, for target images that have a different CPU structure )
 
@@ -87,10 +90,9 @@ CMD ["./vault-hoa", "./app"]
 ```
 
 # Over download
-Go to the release and download the binary you need for your OS
 
+Go to the release and download the binary you need for your OS
 
 # Getting start
 
 Follow the documentation at [CryptVault.cloud](https://cryptvault.cloud/guides/create_your_cryptvault/overview)
-

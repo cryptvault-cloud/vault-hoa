@@ -40,7 +40,7 @@ func getFlagEnvByFlagName(flagName string) string {
 func main() {
 	runner := Runner{}
 	app := &cli.App{
-		Usage:     "vault-client",
+		Usage:     "vault-hoa",
 		Version:   fmt.Sprintf("%s [%s]", version, commit),
 		ArgsUsage: "{application commend to executed }",
 		Action:    runner.Inject,

@@ -3,8 +3,7 @@ module github.com/cryptvault-cloud/vault-hoa
 go 1.25.1
 
 require (
-	github.com/cryptvault-cloud/api v0.2.4
-	github.com/cryptvault-cloud/helper v0.2.1
+	github.com/cryptvault-cloud/api v0.2.6
 	github.com/urfave/cli/v2 v2.27.6
 	go.uber.org/zap v1.26.0
 )
